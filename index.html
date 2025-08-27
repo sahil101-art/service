@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopOnYourBehalf | Personal Shopping Service</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #f8f6f3; color: #222; }
+    header { background: #252525; color: #fff; padding: 30px 12%; text-align: left; }
+    .cta { background: #e63946; color: #fff; padding: 20px; border-radius: 16px; text-align: center; font-size: 1.17em; margin: 30px auto 16px; max-width: 380px; }
+    section { margin: 45px 12%; }
+    h2 { color: #292929; }
+    ol li { margin: 12px 0; }
+    form { background: #fff; border-radius: 14px; box-shadow: 0 0 12px #dfdfdf; padding: 22px; max-width: 440px; margin: 36px auto; }
+    label { font-weight: 500; display: block; margin-bottom: 5px;}
+    input, textarea { width: 100%; padding: 10px; margin-bottom: 18px; border-radius: 8px; border: 1px solid #dedede; font-size: 1em; }
+    button { width: 100%; background: #25d366; color: #fff; border: none; font-size: 1.1em; padding: 12px; border-radius: 12px; cursor: pointer; }
+    button:hover { background: #198754; }
+    .floating { position: fixed; width: 62px; height: 62px; bottom: 26px; right: 26px; background-color: #25d366; color: #fff; border-radius: 50px; text-align: center; box-shadow: 2px 2px 7px #999; z-index: 99; display: flex; justify-content: center; align-items: center; }
+    .whatsapp-icon { font-size: 38px; }
+    @media(max-width:600px){
+      header, section { margin: 0; padding: 15px; }
+      form { padding:16px; margin:24px 0;}
+      .cta { max-width:98vw;}
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h1>ShopOnYourBehalf</h1>
+  <p>Personal Shopping | Live WhatsApp Selection | Delivery</p>
+</header>
+
+<div class="cta">
+  Too busy? Let our team shop for you, send pics live on WhatsApp, and deliver your picks—gifting, personal shopping, or exclusive finds!
+</div>
+
+<section>
+  <h2>How It Works</h2>
+  <ol>
+    <li>Book your shopping service below</li>
+    <li>We go to your chosen store and send you live WhatsApp photos of items</li>
+    <li>You select your favorite, confirm the size/details, and pay</li>
+    <li>We bill, buy, and deliver to your desired location!</li>
+  </ol>
+</section>
+
+<form name="booking" method="POST" netlify>
+  <h3>Book Your Shopper</h3>
+  <label for="name">Your Name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="whatsapp">WhatsApp Number</label>
+  <input type="tel" id="whatsapp" name="whatsapp" required>
+  <label for="store">Preferred Store</label>
+  <input type="text" id="store" name="store" required>
+  <label for="details">Specific item/gift details or instructions</label>
+  <textarea id="details" name="details" rows="3"></textarea>
+  <label for="delivery">Delivery Address</label>
+  <textarea id="delivery" name="delivery" rows="2"></textarea>
+  <button type="submit">Send Booking</button>
+</form>
+
+<div class="floating">
+  <a href="https://api.whatsapp.com/send?phone=YOURNUMBER&text=Hi!%20I%20want%20to%20book%20a%20shopping%20service." target="_blank" style="color: inherit;">
+    <i class="fab fa-whatsapp whatsapp-icon"></i>
+  </a>
+</div>
+
+<section>
+  <h2>Contact & Support</h2>
+  <p>Chat on WhatsApp for queries and instant requests: <b>YOURNUMBER</b></p>
+  <p>Follow us on Instagram for latest finds: <b>@aestheticstuffsonly</b></p>
+</section>
+
+</body>
+</html>
